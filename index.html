@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Xicara de café</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="coffee-canvas" aria-hidden="true"></canvas>
+  <main class="container">
+    <section class="timer-section" aria-live="polite">
+      <h2>Xicara de café está na pia há</h2>
+      <div class="timer" id="timer">
+        <span class="timer-part"><span id="hours">00</span><small>h</small></span>
+        <span class="timer-sep">:</span>
+        <span class="timer-part"><span id="minutes">00</span><small>m</small></span>
+        <span class="timer-sep">:</span>
+        <span class="timer-part"><span id="seconds">00</span><small>s</small></span>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
